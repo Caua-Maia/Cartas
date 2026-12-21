@@ -1,5 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 330" preserveAspectRatio="none">
 <defs>
+ <style>
+ use { transform-box:fill-box; transform-origin:center bottom; animation:vento 4s ease-in-out infinite alternate }
+ use:nth-child(3n) { animation-delay:-2s; animation-duration:5.5s }
+ use:nth-child(5n) { animation-delay:-3s }
+ circle { animation:luz 3s ease-in-out infinite alternate }
+ circle:nth-child(3n) { animation-delay:-2s }
+ @keyframes vento { from { rotate:-1.5deg } to { rotate:2deg } }
+ @keyframes luz { from { opacity:.25 } to { opacity:1 } }
+ @media(prefers-reduced-motion:reduce) { use,circle { animation:none } }
+ </style>
  <path id="p" d="M0 0l-23 3 12-19-10 3 13-24-9 4 12-24-7 4 8-22-4 4 8-29 8 29-4-4 8 22-7-4 12 24-9-4 13 24-10-3 12 19Z"/>
 </defs>
 <path fill="#345881" d="M0 41L65 87 133 59 227 121 285 103 344 147 427 132 574 202 664 179 794 216 961 137 1010 148 1112 94 1153 110 1270 54 1297 69 1387 22 1440 47V330H0"/>
