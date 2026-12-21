@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081931">
+  <title>Cartas Ford Enter</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <div class="ceu" aria-hidden="true"><div id="estrelas"></div><div class="lua"></div></div>
+  <main>
+    <section id="entrada">
+      <svg class="ilustracao" viewBox="0 0 320 140" aria-hidden="true">
+        <defs>
+          <linearGradient id="papel" x2=".25" y2="1"><stop stop-color="#fffae9"/><stop offset="1" stop-color="#f5d8a0"/></linearGradient>
+          <path id="brilho" d="M0-13Q1-1 9 0Q1 1 0 13Q-1 1-9 0Q-1-1 0-13"/>
+        </defs>
+        <path d="M3 103C71 121 81 42 51 59S80 128 133 76S278 94 313 26" fill="none" stroke="#ffdb96" stroke-dasharray="4 6" stroke-linecap="round"/>
+        <g fill="#ffdc94"><use href="#brilho" x="87" y="37"/><use href="#brilho" x="243" y="90"/><use href="#brilho" transform="translate(226 22) scale(.6)"/><use href="#brilho" transform="translate(76 116) scale(.5)"/></g>
+        <g transform="rotate(-10 160 70)">
+          <rect x="99" y="29" width="122" height="85" rx="6" fill="url(#papel)"/>
+          <path d="M100 112L158 60L220 112" stroke="#d6ab70" fill="url(#papel)"/>
+          <path d="M99 35L152 84Q160 91 168 84L221 35" fill="#c39558" opacity=".5"/>
+          <path d="M100 33L154 79Q160 84 166 79L220 33Q219 29 215 29H105Q101 29 100 33" fill="#fff4d8" stroke="#e0bb82"/>
+          <circle cx="160" cy="78" r="17" fill="#a55b2c"/>
+          <circle cx="160" cy="76" r="16" fill="#d58a40" stroke="#ffd790" stroke-width="2"/>
+          <path d="M160 84C141 71 156 66 160 73C164 66 179 71 160 84" fill="#fff2cf"/>
+        </g>
+      </svg>
+      <h1>Cartas <em>Ford Enter</em></h1>
+      <p>Uma carta escrita especialmente para você.</p>
+      <form autocomplete="off" novalidate>
+        <label for="ra">R.A.</label>
+        <div class="campo">
+          <svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16q3-4 6 0m3-6h4m-4 4h3"/></svg>
+          <input id="ra" inputmode="numeric" placeholder="000.000000" required>
+        </div>
+        <label for="nomeEntrada">Nome</label>
+        <div class="campo">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3"/><path d="M5 20q1-6 7-6t7 6"/></svg>
+          <input id="nomeEntrada" autocomplete="name" placeholder="Digite seu nome" required>
+        </div>
+        <button class="acao"><span>Abrir minha carta</span>
+          <svg viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>
+        </button>
+        <div id="erro" role="alert"></div>
+      </form>
+    </section>
+    <section id="entrega" hidden>
+      <button id="envelope">
+        <span class="capa"><span class="papel-saindo" aria-hidden="true">Uma lembrança para guardar ♡</span><span class="aba"></span><span class="selo">CM</span>
+          <span>Para</span><strong id="nome"></strong>
+        </span>
+        Toque no envelope para abrir
+      </button>
+    </section>
+    <section id="leitura" hidden>
+      <article>
+        <span class="papel-brilho" aria-hidden="true"></span>
+        <header>Cartas <em>Ford Enter</em></header>
+        <div id="texto"></div>
+        <div class="assinatura"><span id="despedida">Com carinho,</span><strong>Cauã Maia de Brito</strong><small id="dedicatoria">O monitor · Com orgulho da sua caminhada</small></div>
+        <footer aria-hidden="true">— &nbsp; ♥ &nbsp; —</footer>
+      </article>
+      <button id="guardar" class="guardar" type="button">Guardar minha carta ↗</button>
+      <p class="dica-impressao">Na janela de impressão, escolha “Salvar como PDF”.</p>
+    </section>
+    <button id="sair" hidden>Sair</button>
+  </main>
+</body>
+</html>

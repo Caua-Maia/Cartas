@@ -1,0 +1,5 @@
+*.xlsx
+cartas/
+codigos.csv
+node_modules/
+.teste-*/
